@@ -72,14 +72,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Byte Pulse AI" },
+      { name: "description", content: "Pulse AI Insight is a full-stack web application for real-time system resource monitoring and AI-driven analysis." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Byte Pulse AI" },
+      { property: "og:description", content: "Pulse AI Insight is a full-stack web application for real-time system resource monitoring and AI-driven analysis." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Byte Pulse AI" },
+      { name: "twitter:description", content: "Pulse AI Insight is a full-stack web application for real-time system resource monitoring and AI-driven analysis." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/5a3402f8-83e4-43af-8d3d-3e8c332529ca/id-preview-4b61c0ab--e13777e9-a18d-4b03-855d-31c6c36e4122.lovable.app-1782742144440.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/5a3402f8-83e4-43af-8d3d-3e8c332529ca/id-preview-4b61c0ab--e13777e9-a18d-4b03-855d-31c6c36e4122.lovable.app-1782742144440.png" },
     ],
     links: [
       {
